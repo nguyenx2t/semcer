@@ -64,15 +64,17 @@ line. A GPU is used when available. bf16 moves a severity by up to 0.006.
 
 ## Citation
 
+If you report semcer scores, please cite the paper:
+
 ```bibtex
-@misc{nguyen2026equalcer,
-  title={Equal CER, Unequal Damage: Severity-Weighted Character Error Rate for OCR},
-  author={Nguyen Nguyen and Yongyi Zang},
-  year={2026},
-  eprint={2610.20461},
-  archivePrefix={arXiv},
-  primaryClass={cs.CL},
-  url={https://arxiv.org/abs/2610.20461},
+@misc{nguyen2026semcer,
+  title         = {Equal CER, Unequal Damage: Severity-Weighted Character Error Rate for OCR},
+  author        = {Nguyen, Nguyen and Zang, Yongyi},
+  year          = {2026},
+  eprint        = {2610.20461},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2610.20461}
 }
 ```
 

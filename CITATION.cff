@@ -3,6 +3,7 @@ message: "If you use semcer, please cite the paper."
 title: "semcer"
 abstract: "A character error rate for OCR that weights each edit by its severity, scored by a local model."
 type: software
+version: 0.1.6
 authors:
   - family-names: Nguyen
     given-names: Nguyen

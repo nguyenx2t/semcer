@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "semcer"
-version = "0.1.5"
+version = "0.1.6"
 description = "semcer: a character error rate for OCR that weights each edit by its severity, scored by a local model."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -40,6 +40,7 @@ dependencies = [
 test = ["pytest>=7.0", "pytest-xdist", "hypothesis", "psutil"]
 
 [project.urls]
+Paper = "https://arxiv.org/abs/2610.20461"
 Repository = "https://github.com/nguyenx2t/semcer"
 Issues = "https://github.com/nguyenx2t/semcer/issues"
 

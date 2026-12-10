@@ -38,6 +38,7 @@ __all__ = [
     "align_graphemes",
     "cer",
     "cer_stats",
+    "cite",
     "clear_cache",
     "enable_logging",
     "graphemes",
@@ -46,7 +47,27 @@ __all__ = [
     "score",
 ]
 
+__citation__ = """\
+@misc{nguyen2026semcer,
+  title         = {Equal CER, Unequal Damage: Severity-Weighted Character Error Rate for OCR},
+  author        = {Nguyen, Nguyen and Zang, Yongyi},
+  year          = {2026},
+  eprint        = {2610.20461},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2610.20461}
+}
+"""
+
 _DEFAULT: dict[str, Any] = {}
+
+
+def cite() -> str:
+    """Return the BibTeX entry for the semcer paper (arXiv:2610.20461).
+
+    Please cite it if you report semcer scores: ``print(semcer.cite())``.
+    """
+    return __citation__
 
 
 def score(reference: str, hypothesis: str, **kwargs) -> PairResult:

@@ -38,7 +38,11 @@ Given a reference transcription and an OCR or VLM transcription, the model
 rates every character edit from 0 (harmless) to 1 (meaning lost). A line's
 semcer is the sum of those severities divided by the reference length.
 
-## Use
+## Usage
+
+```bash
+pip install semcer
+```
 
 ```python
 import semcer
@@ -91,15 +95,17 @@ A clear pair is two edits in one line whose judge severities differ by at least
 
 ## Citation
 
+If you report semcer scores, please cite the paper:
+
 ```bibtex
-@misc{nguyen2026equalcer,
-  title={Equal CER, Unequal Damage: Severity-Weighted Character Error Rate for OCR},
-  author={Nguyen Nguyen and Yongyi Zang},
-  year={2026},
-  eprint={2610.20461},
-  archivePrefix={arXiv},
-  primaryClass={cs.CL},
-  url={https://arxiv.org/abs/2610.20461},
+@misc{nguyen2026semcer,
+  title         = {Equal CER, Unequal Damage: Severity-Weighted Character Error Rate for OCR},
+  author        = {Nguyen, Nguyen and Zang, Yongyi},
+  year          = {2026},
+  eprint        = {2610.20461},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2610.20461}
 }
 ```
 
